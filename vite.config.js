@@ -92,7 +92,7 @@ export default defineConfig(({ command, mode }) => ({
         globPatterns: ["**/*.{js,css,html,ico,png,svg,ttf,woff,woff2}"],
         // Matched against pathname + search: keep the index.html fallback off
         // real files, otherwise /sw.js is served as the app itself.
-        navigateFallbackDenylist: [/\.[a-z0-9]+(\?|$)/i],
+        navigateFallbackDenylist: [/\.[a-z0-9]+(\?|$)/i, /^\/\.within\.website\//],
         cleanupOutdatedCaches: true,
       },
       manifest: {
